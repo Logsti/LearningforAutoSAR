@@ -1,0 +1,16 @@
+-c
+-I"E:/01_work/05_WCP55/02_workspace/S32K144_Interrupt_Led/include"
+-I"E:/01_work/05_WCP55/02_workspace/S32K144_Interrupt_Led/Mca/generate/include"
+-I"E:/01_work/05_WCP55/02_workspace/S32K144_Interrupt_Led/Mca/modul/Base_TS_T40D2M10I4R0/include"
+-I"E:/01_work/05_WCP55/02_workspace/S32K144_Interrupt_Led/Mca/modul/Dio_TS_T40D2M10I4R0/include"
+-I"E:/01_work/05_WCP55/02_workspace/S32K144_Interrupt_Led/Mca/modul/Gpt_TS_T40D2M10I4R0/include"
+-I"E:/01_work/05_WCP55/02_workspace/S32K144_Interrupt_Led/Mca/modul/Mcu_TS_T40D2M10I4R0/include"
+-I"E:/01_work/05_WCP55/02_workspace/S32K144_Interrupt_Led/Mca/modul/Port_TS_T40D2M10I4R0/include"
+-I"E:/01_work/05_WCP55/02_workspace/S32K144_Interrupt_Led/Mcal/modul/Rte_TS_T40D2M10I4R0/include"
+-x assembler-with-cpp
+-DSTART_FROM_FLASH
+-DAUTOSAR_OS_NOT_USED
+-g3
+-mcpu=cortex-m4
+-specs=nosys.specs
+--sysroot="C:/NXP/S32DS_ARM_v2.2/S32DS/build_tools/gcc_v6.3/gcc-6.3-arm32-eabi/arm-none-eabi/newlib"
